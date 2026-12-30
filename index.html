@@ -7,9 +7,12 @@
 <canvas id="c"></canvas>
 <div id="bar">
 <div id="msg" role="status">Chọn một bài nhạc để tim đập theo</div>
+<div style="display:flex;gap:8px;width:100%;max-width:560px;align-items:center"><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Tua nhạc" style="flex:1;accent-color:#ff3fc4"><span id="time">0:00</span></div>
+<select id="col" class="b" aria-label="Màu tim" style="font:inherit;color:#ffe6f6;background:#3a0b30;border:1px solid #ff3fc4;border-radius:99px;padding:10px"><option value="0">Nhiều màu</option><option value="1">Hồng</option><option value="2">Xanh biển</option><option value="3">Vàng cam</option><option value="4">Tím</option></select>
 <label class="b">Chọn nhạc<input id="f" type="file" accept="audio/*"></label>
 <button id="d">Nhịp demo</button>
 <button id="w">Mở màn hình chiếu</button>
+<label class="b"><input id="auto" type="checkbox" checked> Đổi màu khi đập mạnh</label>
 <button id="t">Gõ nhịp</button>
 <button id="p">Tạm dừng</button>
 <button id="s">Ẩn nút</button>
